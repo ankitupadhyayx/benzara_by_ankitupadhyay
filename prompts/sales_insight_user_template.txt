@@ -1,0 +1,10 @@
+Generate structured executive business insights grounded strictly in the validated sales analytics JSON below.
+
+OBSERVATION PERIOD: {observation_period}
+CURRENCY CODE: {currency_code} (currency_verified={currency_verified})
+FILTERED VIEW: {is_filtered}
+
+ALLOWED NUMERIC VALUES AND EVIDENCE KEYS ARE STRICTLY LIMITED TO THIS PAYLOAD:
+{analytics_payload_json}
+
+Return between 5 and 8 insights spanning revenue, SKU dynamics, order & status patterns, vendor/route performance, data-quality caveats, and actionable recommendations.

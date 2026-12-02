@@ -1,0 +1,22 @@
+Generate a commercial lifestyle photograph for SKU "{sku}" ({variant_label}).
+
+CREATIVE BRIEF:
+- Product Category / Type: {product_category}
+- Creative Concept: {creative_concept}
+- Scene & Environment: {scene_description}
+- Interior Style: {interior_style}
+- Camera Perspective & Framing: {camera_perspective} | {composition}
+- Lighting Direction & Mood: {lighting}
+- Color Palette: {color_palette}
+- Supporting Props (subtle contextual staging only; keep separate from product): {supporting_props}
+- Background: {background}
+- Product Positioning: {product_positioning}
+
+STRICT IDENTITY LOCKS FROM SOURCE PHOTOGRAPH & VENDOR DATA:
+- Exact Color & Finish: {locked_color}
+- Exact Materials: {locked_material}
+- Visible Structural Details to Keep Unchanged: {locked_details}
+- Quality Requirements: {visual_quality_requirements}
+- Avoid (Negative Constraints): {negative_prompt}
+
+Keep the product from the attached source photograph visually faithful and clearly recognizable as the primary focal subject.

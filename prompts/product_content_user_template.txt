@@ -1,0 +1,11 @@
+Generate structured marketplace content for the following verified vendor product.
+
+CRITICAL REMINDERS:
+- Preserve `sku` exactly as: "{sku}"
+- Cite ONLY valid evidence identifiers from `available_evidence_ids`: {available_evidence_ids}
+- NEVER use `shipping_cartons_excluded_from_product_dims` as product dimensions or product weight.
+- If a specification is `null` or absent in the JSON context below, leave it `null` / unstated.
+
+VERIFIED SOURCE PRODUCT CONTEXT (JSON):
+{product_context_json}
+{repair_section}

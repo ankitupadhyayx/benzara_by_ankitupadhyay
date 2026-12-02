@@ -1,0 +1,55 @@
+[project]
+name = "benzara-ai-agent"
+version = "0.1.0"
+description = "Benzara AI Commerce Intelligence Agent — Track A Python Agentic Pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.0.0",
+    "httpx>=0.28.0",
+    "langgraph>=0.3.0",
+    "matplotlib>=3.11.2",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.0",
+    "pillow>=11.0.0",
+    "pyarrow>=18.0.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "tenacity>=9.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short --strict-markers"
+markers = [
+    "unit: Pure deterministic unit tests (offline, fast)",
+    "integration: Multi-component or stage-pipeline integration tests (mocked externals)",
+    "e2e: End-to-end local CLI tests executing main.py subprocess or entrypoint",
+    "live_api: Live Gemini/external network smoke tests requiring RUN_LIVE_API_TESTS=1",
+    "slow: Higher-volume synthetic stress or rendering tests",
+    "regression: Defect regression and cross-sheet isolation invariant tests",
+    "security: Secret redaction, SSRF, path traversal, privacy, and prompt-injection tests",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+exclude = [".venv", "output", "images", "docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
